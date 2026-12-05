@@ -44,10 +44,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **Latest releases** · 最近发布
 
 <!-- releases:start -->
-<code>12-05</code> <a href="https://github.com/depthsky2016/freshen/releases/tag/v0.8.1">常新 Freshen v0.8.1</a><br>
-<code>12-02</code> <a href="https://github.com/depthsky2016/zapthen/releases/tag/v0.70.7">Zapthen v0.70.7</a><br>
-<code>11-28</code> <a href="https://github.com/depthsky2016/shotbox/releases/tag/v0.12.2">Shotbox v0.12.2</a><br>
-<code>11-28</code> <a href="https://github.com/depthsky2016/filewise/releases/tag/v0.9.0">Filewise v0.9.0</a>
+<code>12-05</code> <a href="https://github.com/depthsky2016/freshen/releases/tag/v0.8.5">常新 Freshen v0.8.5</a><br>
+<code>12-03</code> <a href="https://github.com/depthsky2016/zapthen/releases/tag/v0.70.7">Zapthen v0.70.7</a><br>
+<code>11-29</code> <a href="https://github.com/depthsky2016/filewise/releases/tag/v0.9.0">Filewise v0.9.0</a><br>
+<code>11-28</code> <a href="https://github.com/depthsky2016/shotbox/releases/tag/v0.12.2">Shotbox v0.12.2</a>
 <!-- releases:end -->
 
 </td>

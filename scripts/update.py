@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """把「最近发布」和「最近在写」填进 README 的标记区间。
 用法：python3 scripts/update.py [README 路径...]；GitHub Action 每天跑一次。"""
-import json, os, re, sys, urllib.request, xml.etree.ElementTree as ET
+import datetime, json, os, re, sys, urllib.request, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
 REPOS = ["filewise", "shotbox", "zapthen", "freshen"]
@@ -21,7 +21,8 @@ def releases(n=4):
     for repo in REPOS:
         try:
             r = json.loads(get(f"https://api.github.com/repos/depthsky2016/{repo}/releases/latest"))
-            out.append((r["published_at"][:10], f'<a href="{r["html_url"]}">{NAMES[repo]} {r["tag_name"]}</a>'))  # (date, link)
+            bj = (datetime.datetime.fromisoformat(r["published_at"].replace("Z", "+00:00")) + datetime.timedelta(hours=8)).strftime("%Y-%m-%d")  # 和文章一样按北京时间记日期
+            out.append((bj, f'<a href="{r["html_url"]}">{NAMES[repo]} {r["tag_name"]}</a>'))  # (date, link)
         except Exception as e:
             print("release skip", repo, e, file=sys.stderr)
     out.sort(reverse=True)
