@@ -1,16 +1,12 @@
 ### 每天两小时，同时推进 20 个产品
 
-我叫 Jiang，白天上班，留给自己产品的只有晚上两个小时。
+我是 Jiang，白天社畜，晚上做产品，但留给产品的只有晚上两个小时。
 
-这点时间，一个人写代码是不够的。所以写代码和发版都交给了 AI，我管拍板和挑刺，再拿手机把新版本用一遍。要我决定的事，AI 会攒在一张单子上，我回几个字就行。
+通常情况是，我定义需求，AI 负责开发和交付，我最终测试，时间久了就形成了一套越来越丝滑的工作流，最后连需要我决定的事情也只需要打勾了。这一路怎么做的，我都记录在[业余巨头](https://sidegiants.com/?ref=github-profile)。
 
-AI 也犯错。同一个错犯到第二次，我就让它写成一条规矩，到现在攒了 31 条。
+AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗？我相信不会。
 
-这么做到现在，收入还不够付 AI 的订阅费。
-
-这套做法我在慢慢整理，打算开源，过程先写在[业余巨头](https://sidegiants.com/automation/?ref=github-profile)。**Follow 我**，开源那天你会在 GitHub 首页看到。
-
-<sub>I have two hours a day after work. AI writes the code and ships it; I make the calls, nitpick, and try every build on my phone.</sub>
+<sub>Day job by day, products by night, with two hours to spare. I define what to build, AI builds and ships it, and I test it in the end.</sub>
 
 <br>
 
