@@ -53,13 +53,13 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 </td>
 <td valign="top" width="400">
 
-**On my blog** · 最近在写 <sub>(in Chinese)</sub>
+**On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
-<code>12-05</code> <a href="https://sidegiants.com/automation/ai-coding-cost/?ct=github-profile">用 AI 写代码，每月花费怎么控制</a><br>
-<code>12-04</code> <a href="https://sidegiants.com/dev/new-product-day-one/?ct=github-profile">新 App 开工第一天先搭什么</a><br>
-<code>12-03</code> <a href="https://sidegiants.com/business/small-business-program/?ct=github-profile">App Store 抽成是 15% 还是 30%</a><br>
-<code>12-02</code> <a href="https://sidegiants.com/growth/google-indexing-new-site/?ct=github-profile">新网站怎么让 Google 尽快收录</a>
+<code>12-05</code> <a href="https://sidegiants.com/en/automation/ai-coding-cost/?ct=github-profile">How to Control AI Coding Costs</a><br>
+<code>12-04</code> <a href="https://sidegiants.com/en/dev/new-product-day-one/?ct=github-profile">What to Set Up on Day One of a New App</a><br>
+<code>12-03</code> <a href="https://sidegiants.com/en/business/small-business-program/?ct=github-profile">App Store Commission 15% or 30%</a><br>
+<code>12-02</code> <a href="https://sidegiants.com/en/growth/google-indexing-new-site/?ct=github-profile">How to Get a New Website Indexed by Google Fast</a>
 <!-- posts:end -->
 
 </td>

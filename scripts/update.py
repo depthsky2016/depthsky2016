@@ -6,7 +6,7 @@ from email.utils import parsedate_to_datetime
 
 REPOS = ["filewise", "shotbox", "zapthen", "freshen"]
 NAMES = {"filewise": "Filewise", "shotbox": "Shotbox", "zapthen": "Zapthen", "freshen": "常新 Freshen"}
-FEED = "https://sidegiants.com/feed.xml"
+FEED = "https://sidegiants.com/en/feed.xml"   # 2026-12-05 起业余巨头有英文版；GitHub 访客以海外为主，列英文文章
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 
 def get(url, accept="application/vnd.github+json"):
@@ -34,7 +34,7 @@ def posts(n=4):
         title = (it.findtext("title") or "").strip()
         link = (it.findtext("link") or "").strip()
         pub = it.findtext("pubDate")
-        if not title or not link or "/en/" in link:
+        if not title or not link:
             continue
         d = parsedate_to_datetime(pub).strftime("%Y-%m-%d") if pub else ""
         short = re.split(r"[：:]", title)[0]
