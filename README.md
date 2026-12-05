@@ -1,14 +1,16 @@
 ### 每天两小时，同时推进 20 个产品
 
-我是 Jiang，一个人做产品。让这件事跑起来的，是三条规矩：
+我叫 Jiang，白天上班，留给自己产品的只有晚上两个小时。
 
-1. **AI 自己定、自己做，只把要我拍板的事攒成一张单子。** 我每天答一次。
-2. **同一个错犯了两次，就写成规矩。** 现在有 31 个 hook 在自动拦。
-3. **测试包直接装到我手机上。** 我只管用着顺不顺，原因 AI 自己去查。
+这点时间，一个人写代码是不够的。所以写代码和发版都交给了 AI，我管拍板和挑刺，再拿手机把新版本用一遍。要我决定的事，AI 会攒在一张单子上，我回几个字就行。
 
-这些规矩和 hook 我正在整理开源，搭法先写在[业余巨头](https://sidegiants.com/automation/?ref=github-profile)。**Follow 我**，开源那天你会在 GitHub 首页看到。
+AI 也犯错。同一个错犯到第二次，我就让它写成一条规矩，到现在攒了 31 条。
 
-<sub>One person, 20 products, two hours a day. This is how I split the work with AI, and I'm open-sourcing the setup.</sub>
+这么做到现在，收入还不够付 AI 的订阅费。
+
+这套做法我在慢慢整理，打算开源，过程先写在[业余巨头](https://sidegiants.com/automation/?ref=github-profile)。**Follow 我**，开源那天你会在 GitHub 首页看到。
+
+<sub>I have two hours a day after work. AI writes the code and ships it; I make the calls, nitpick, and try every build on my phone.</sub>
 
 <br>
 
