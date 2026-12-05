@@ -1,10 +1,18 @@
-### 我被 App Store 拒了 31 次，每一次都记下了原因和改法
+### 每天两小时，同时推进 20 个产品
 
-我是 Jiang，白天上班，下班后一个人用 AI 做产品，到现在做了 17 个 App 和 12 个网站。被拒的记录在[业余巨头第 2 章](https://sidegiants.com/appstore/?ref=github-profile)，你上架时可以照着绕开。
+我是 Jiang，一个人做产品。我和 AI 是这样分工的：
 
-<sub>Hi, I'm Jiang. I build apps alone after work with AI. Apple rejected me 31 times, and I wrote down every reason and fix.</sub>
+<table>
+<tr><th>我做，每天两小时</th><th>AI 做，其余时间</th></tr>
+<tr><td>定做什么、不做什么</td><td>写代码，测试，出包</td></tr>
+<tr><td>看设计和文案顺不顺眼</td><td>发版，提审，按被拒的原因改</td></tr>
+<tr><td>拿真机用一遍</td><td>回用户的信，查数据和日志</td></tr>
+<tr><td>办只有本人能办的事</td><td>看着几十个定时任务</td></tr>
+</table>
 
-**Follow 我**，下一个开源的工具会出现在你的 GitHub 首页。
+这些规矩和 hook 我正在整理开源，搭法先写在[业余巨头](https://sidegiants.com/automation/?ref=github-profile)。**Follow 我**，开源那天你会在 GitHub 首页看到。
+
+<sub>One person, 20 products, two hours a day. This is how I split the work with AI, and I'm open-sourcing the setup.</sub>
 
 <br>
 
