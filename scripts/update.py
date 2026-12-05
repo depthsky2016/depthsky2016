@@ -38,7 +38,7 @@ def posts(n=4):
             continue
         d = parsedate_to_datetime(pub).strftime("%Y-%m-%d") if pub else ""
         short = re.split(r"[：:]", title)[0]
-        items.append((d, f'<a href="{link}?ref=github-profile">{short}</a>'))
+        items.append((d, f'<a href="{link}?ct=github-profile">{short}</a>'))
     items.sort(reverse=True)
     return "<br>\n".join(f"<code>{d[5:]}</code> {t}" for d, t in items[:n])
 
