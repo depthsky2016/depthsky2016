@@ -30,16 +30,16 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 
 <table>
 <tr>
-<td align="center" valign="top" width="200"><a href="https://filewise.gatheon.com/en/?ct=github-profile"><img src="assets/filewise.png" width="64" alt="Filewise"></a><br><b>Filewise</b><br>Renames files by what's inside<br><sub>按内容给文件改名</sub><br><a href="https://filewise.gatheon.com/en/?ct=github-profile">Download</a> · <a href="https://filewise.gatheon.com/?ct=github-profile">下载</a> · <a href="https://github.com/depthsky2016/filewise">Source</a></td>
-<td align="center" valign="top" width="200"><a href="https://box.gatheon.com/en/?ct=github-profile"><img src="assets/shotbox.png" width="64" alt="Shotbox"></a><br><b>Shotbox</b><br>Find any screenshot by a word<br><sub>一个词找回截图</sub><br><a href="https://box.gatheon.com/en/?ct=github-profile">Download</a> · <a href="https://box.gatheon.com/?ct=github-profile">下载</a> · <a href="https://github.com/depthsky2016/shotbox">Source</a></td>
-<td align="center" valign="top" width="200"><a href="https://zapthen.com/en/?ct=github-profile"><img src="assets/zapthen.png" width="64" alt="Zapthen"></a><br><b>Zapthen</b><br>Your next step, one right-click away<br><sub>按住右键就有下一步</sub><br><a href="https://zapthen.com/en/?ct=github-profile">Download</a> · <a href="https://zapthen.com/?ct=github-profile">下载</a> · <a href="https://github.com/depthsky2016/zapthen">Source</a></td>
-<td align="center" valign="top" width="200"><a href="https://freshen.gatheon.com/en/?ct=github-profile"><img src="assets/freshen.png" width="64" alt="Freshen 常新"></a><br><b>Freshen 常新</b><br>Update every app in one click<br><sub>所有 App 点一下更新</sub><br><a href="https://freshen.gatheon.com/en/?ct=github-profile">Download</a> · <a href="https://freshen.gatheon.com/?ct=github-profile">下载</a> · <a href="https://github.com/depthsky2016/freshen">Source</a></td>
+<td align="center" valign="top" width="200"><a href="https://filewise.gatheon.com/en/?ct=github-profile"><img src="assets/filewise.png" width="64" alt="Filewise"></a><br><b>Filewise</b><br>Files named by content<br><sub>按内容给文件改名</sub><br><a href="https://filewise.gatheon.com/en/?ct=github-profile">Download</a> · <a href="https://filewise.gatheon.com/?ct=github-profile">下载</a> · <a href="https://github.com/depthsky2016/filewise">Source</a></td>
+<td align="center" valign="top" width="200"><a href="https://box.gatheon.com/en/?ct=github-profile"><img src="assets/shotbox.png" width="64" alt="Shotbox"></a><br><b>Shotbox</b><br>Screenshots, searchable<br><sub>一个词找回截图</sub><br><a href="https://box.gatheon.com/en/?ct=github-profile">Download</a> · <a href="https://box.gatheon.com/?ct=github-profile">下载</a> · <a href="https://github.com/depthsky2016/shotbox">Source</a></td>
+<td align="center" valign="top" width="200"><a href="https://zapthen.com/en/?ct=github-profile"><img src="assets/zapthen.png" width="64" alt="Zapthen"></a><br><b>Zapthen</b><br>Right-click, next step<br><sub>按住右键就有下一步</sub><br><a href="https://zapthen.com/en/?ct=github-profile">Download</a> · <a href="https://zapthen.com/?ct=github-profile">下载</a> · <a href="https://github.com/depthsky2016/zapthen">Source</a></td>
+<td align="center" valign="top" width="200"><a href="https://freshen.gatheon.com/en/?ct=github-profile"><img src="assets/freshen.png" width="64" alt="Freshen 常新"></a><br><b>Freshen 常新</b><br>One-click app updates<br><sub>所有 App 点一下更新</sub><br><a href="https://freshen.gatheon.com/en/?ct=github-profile">Download</a> · <a href="https://freshen.gatheon.com/?ct=github-profile">下载</a> · <a href="https://github.com/depthsky2016/freshen">Source</a></td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td valign="top" width="400">
 
 **Latest releases** · 最近发布
 
@@ -51,7 +51,7 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 <!-- releases:end -->
 
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="400">
 
 **On my blog** · 最近在写 <sub>(in Chinese)</sub>
 
