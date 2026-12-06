@@ -57,9 +57,9 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 
 <!-- posts:start -->
 <code>12-06</code> <a href="https://sidegiants.com/en/ops/site-vs-xiaohongshu/?ct=github-profile">Why I Write the Same Topic Twice, Once for My Site and Once for Xiaohongshu (RedNote)</a><br>
-<code>12-05</code> <a href="https://sidegiants.com/en/automation/ai-coding-cost/?ct=github-profile">How to Control AI Coding Costs</a><br>
-<code>12-04</code> <a href="https://sidegiants.com/en/dev/new-product-day-one/?ct=github-profile">What to Set Up on Day One of a New App</a><br>
-<code>12-03</code> <a href="https://sidegiants.com/en/business/small-business-program/?ct=github-profile">App Store Commission 15% or 30%</a>
+<code>12-05</code> <a href="https://sidegiants.com/en/automation/ai-coding-cost/?ct=github-profile">Over 80% of My AI Coding Bill Goes to Re-reading Context</a><br>
+<code>12-04</code> <a href="https://sidegiants.com/en/dev/new-product-day-one/?ct=github-profile">On Day One of a New App, Do Four Things That Aren't Features</a><br>
+<code>12-03</code> <a href="https://sidegiants.com/en/business/small-business-program/?ct=github-profile">The App Store's 15% Commission Isn't Automatic, You Have to Apply</a>
 <!-- posts:end -->
 
 </td>
