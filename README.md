@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
+<code>12-08</code> <a href="https://sidegiants.com/en/compliance/privacy-policy-and-terms/?ct=github-profile">A Solo App Developer Doesn't Need a Lawyer for the Privacy Policy and Terms of Use</a><br>
 <code>12-07</code> <a href="https://sidegiants.com/en/company/subscription-bookkeeping/?ct=github-profile">Ten to Twenty Subscription Charges a Month, Tracked in One Ledger</a><br>
 <code>12-06</code> <a href="https://sidegiants.com/en/ops/site-vs-xiaohongshu/?ct=github-profile">Why I Write the Same Topic Twice, Once for My Site and Once for Xiaohongshu (RedNote)</a><br>
-<code>12-05</code> <a href="https://sidegiants.com/en/automation/ai-coding-cost/?ct=github-profile">Over 80% of My AI Coding Bill Goes to Re-reading Context</a><br>
-<code>12-04</code> <a href="https://sidegiants.com/en/dev/new-product-day-one/?ct=github-profile">On Day One of a New App, Do Four Things That Aren't Features</a>
+<code>12-05</code> <a href="https://sidegiants.com/en/automation/ai-coding-cost/?ct=github-profile">Over 80% of My AI Coding Bill Goes to Re-reading Context</a>
 <!-- posts:end -->
 
 </td>
