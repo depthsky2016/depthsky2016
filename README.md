@@ -7,7 +7,7 @@
 
 I'm Jiang. Office worker by day, product maker by night, though only two hours each evening go to the products.
 
-Usually I define what to build, AI develops and ships it, and I do the final test. Over time this turned into a workflow that keeps getting smoother, and now even the decisions that need me are mostly a checkbox. I've written down how it all works on [Side Giants](https://sidegiants.com/en/?ct=github-profile).
+Usually I define what to build, AI develops and ships it, and I do the final test. Over time this turned into a workflow that keeps getting smoother, and now even the decisions that need me are mostly a checkbox. I've written down how it all works on [Side Giants](https://sidegiants.com/en/?ct=github-profile) and post shorter notes [on X](https://x.com/sidegiants).
 
 Does AI understand people? I think so, or at least it seems to. Will AI replace people? I believe not.
 
