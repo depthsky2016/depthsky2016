@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
+<code>12-11</code> <a href="https://sidegiants.com/en/growth/product-page-ab-test/?ct=github-profile">App Store Product Page A/B Tests Never Reach a Result When Your App Gets a Few Hundred Impressions a Month</a><br>
 <code>12-10</code> <a href="https://sidegiants.com/en/ops/review-replies/?ct=github-profile">Replying to a Bad App Store Review Starts With What You Were Protecting, and My First Draft Apologizing Point by Point Got Sent Back</a><br>
 <code>12-09</code> <a href="https://sidegiants.com/en/dev/crash-monitoring/?ct=github-profile">A Small App Often Shows Zero Crashes in App Store Connect, So Make the App Record How It Last Exited</a><br>
-<code>12-08</code> <a href="https://sidegiants.com/en/compliance/privacy-policy-and-terms/?ct=github-profile">A Solo App Developer Doesn't Need a Lawyer for the Privacy Policy and Terms of Use</a><br>
-<code>12-07</code> <a href="https://sidegiants.com/en/company/subscription-bookkeeping/?ct=github-profile">Ten to Twenty Subscription Charges a Month, Tracked in One Ledger</a>
+<code>12-08</code> <a href="https://sidegiants.com/en/compliance/privacy-policy-and-terms/?ct=github-profile">A Solo App Developer Doesn't Need a Lawyer for the Privacy Policy and Terms of Use</a>
 <!-- posts:end -->
 
 </td>
