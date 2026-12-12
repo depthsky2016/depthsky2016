@@ -44,7 +44,7 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **Latest releases** · 最近发布
 
 <!-- releases:start -->
-<code>12-11</code> <a href="https://github.com/depthsky2016/freshen/releases/tag/v0.8.13">常新 Freshen v0.8.13</a><br>
+<code>12-11</code> <a href="https://github.com/depthsky2016/freshen/releases/tag/v0.8.16">常新 Freshen v0.8.16</a><br>
 <code>12-09</code> <a href="https://github.com/depthsky2016/zapthen/releases/tag/v0.70.8">Zapthen v0.70.8</a><br>
 <code>12-09</code> <a href="https://github.com/depthsky2016/shotbox/releases/tag/v0.12.4">Shotbox v0.12.4</a><br>
 <code>12-09</code> <a href="https://github.com/depthsky2016/filewise/releases/tag/v0.9.4">Filewise v0.9.4</a>
@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
+<code>12-12</code> <a href="https://sidegiants.com/en/growth/free-promo-second/?ct=github-profile">Our Second App Store Free Promotion Used an App That Works on First Launch, and Active Users Tripled</a><br>
 <code>12-11</code> <a href="https://sidegiants.com/en/growth/product-page-ab-test/?ct=github-profile">App Store Product Page A/B Tests Never Reach a Result When Your App Gets a Few Hundred Impressions a Month</a><br>
 <code>12-10</code> <a href="https://sidegiants.com/en/ops/review-replies/?ct=github-profile">Replying to a Bad App Store Review Starts With What You Were Protecting, and My First Draft Apologizing Point by Point Got Sent Back</a><br>
-<code>12-09</code> <a href="https://sidegiants.com/en/dev/crash-monitoring/?ct=github-profile">A Small App Often Shows Zero Crashes in App Store Connect, So Make the App Record How It Last Exited</a><br>
-<code>12-08</code> <a href="https://sidegiants.com/en/compliance/privacy-policy-and-terms/?ct=github-profile">A Solo App Developer Doesn't Need a Lawyer for the Privacy Policy and Terms of Use</a>
+<code>12-09</code> <a href="https://sidegiants.com/en/dev/crash-monitoring/?ct=github-profile">A Small App Often Shows Zero Crashes in App Store Connect, So Make the App Record How It Last Exited</a>
 <!-- posts:end -->
 
 </td>
