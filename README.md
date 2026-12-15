@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
+<code>12-15</code> <a href="https://sidegiants.com/en/automation/ai-crawler-official-ip/?ct=github-profile">We Checked Which Pages AI Crawlers Read on Our Sites Against the Official IP Lists, and About One Request in Ten Was Fake</a><br>
 <code>12-14</code> <a href="https://sidegiants.com/en/dev/browser-extension-stores/?ct=github-profile">Our Browser Extension Was First Rejected by the Chrome Web Store for Listing Website Names in the Description</a><br>
 <code>12-13</code> <a href="https://sidegiants.com/en/dev/photo-permission-skip/?ct=github-profile">A Skip Button in Our iOS Onboarding Meant Half of New Users Never Granted Photo Access</a><br>
-<code>12-12</code> <a href="https://sidegiants.com/en/growth/free-promo-second/?ct=github-profile">Our Second App Store Free Promotion Used an App That Works on First Launch, and Active Users Tripled</a><br>
-<code>12-11</code> <a href="https://sidegiants.com/en/growth/product-page-ab-test/?ct=github-profile">App Store Product Page A/B Tests Never Reach a Result When Your App Gets a Few Hundred Impressions a Month</a>
+<code>12-12</code> <a href="https://sidegiants.com/en/growth/free-promo-second/?ct=github-profile">Our Second App Store Free Promotion Used an App That Works on First Launch, and Active Users Tripled</a>
 <!-- posts:end -->
 
 </td>
