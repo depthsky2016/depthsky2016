@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
+<code>12-18</code> <a href="https://sidegiants.com/en/dev/mac-catalyst-browser/?ct=github-profile">Mac Catalyst Got Our iOS Browser Running on the Mac After Changing Three Files, and Mac Habits Took Three More Hours</a><br>
 <code>12-17</code> <a href="https://sidegiants.com/en/company/pending-decisions-default/?ct=github-profile">My AI Agents Queued About 40 Decisions a Day for Me, and Nearly 90% Vanished Before I Saw Them</a><br>
 <code>12-16</code> <a href="https://sidegiants.com/en/compliance/age-rating-ads/?ct=github-profile">We Answered No to Advertising in the App Store Age Rating, and Automated Review Sent Back Our Ad-Blocking Browser</a><br>
-<code>12-15</code> <a href="https://sidegiants.com/en/automation/ai-crawler-official-ip/?ct=github-profile">We Checked Which Pages AI Crawlers Read on Our Sites Against the Official IP Lists, and About One Request in Ten Was Fake</a><br>
-<code>12-14</code> <a href="https://sidegiants.com/en/dev/browser-extension-stores/?ct=github-profile">Our Browser Extension Was First Rejected by the Chrome Web Store for Listing Website Names in the Description</a>
+<code>12-15</code> <a href="https://sidegiants.com/en/automation/ai-crawler-official-ip/?ct=github-profile">We Checked Which Pages AI Crawlers Read on Our Sites Against the Official IP Lists, and About One Request in Ten Was Fake</a>
 <!-- posts:end -->
 
 </td>
