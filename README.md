@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
+<code>12-20</code> <a href="https://sidegiants.com/en/growth/free-promo-queue/?ct=github-profile">We rotate free promotions across our iOS apps, three days free each with one day between, and the schedule only says the earliest date an app can go</a><br>
 <code>12-19</code> <a href="https://sidegiants.com/en/automation/batch-image-quota-resume/?ct=github-profile">When Our AI Image Quota Ran Out Mid-Batch, the Script Slept Until the Reset and Picked Up Where It Stopped, and All 120 Images Were Done in a Day</a><br>
 <code>12-18</code> <a href="https://sidegiants.com/en/dev/mac-catalyst-browser/?ct=github-profile">Mac Catalyst Got Our iOS Browser Running on the Mac After Changing Three Files, and Mac Habits Took Three More Hours</a><br>
-<code>12-17</code> <a href="https://sidegiants.com/en/company/pending-decisions-default/?ct=github-profile">My AI Agents Queued About 40 Decisions a Day for Me, and Nearly 90% Vanished Before I Saw Them</a><br>
-<code>12-16</code> <a href="https://sidegiants.com/en/compliance/age-rating-ads/?ct=github-profile">We Answered No to Advertising in the App Store Age Rating, and Automated Review Sent Back Our Ad-Blocking Browser</a>
+<code>12-17</code> <a href="https://sidegiants.com/en/company/pending-decisions-default/?ct=github-profile">My AI Agents Queued About 40 Decisions a Day for Me, and Nearly 90% Vanished Before I Saw Them</a>
 <!-- posts:end -->
 
 </td>
