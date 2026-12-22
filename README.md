@@ -44,10 +44,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **Latest releases** · 最近发布
 
 <!-- releases:start -->
+<code>12-22</code> <a href="https://github.com/depthsky2016/zapthen/releases/tag/v0.70.10">Zapthen v0.70.10</a><br>
+<code>12-22</code> <a href="https://github.com/depthsky2016/freshen/releases/tag/v0.8.18">常新 Freshen v0.8.18</a><br>
 <code>12-21</code> <a href="https://github.com/depthsky2016/shotbox/releases/tag/v0.12.5">Shotbox v0.12.5</a><br>
-<code>12-20</code> <a href="https://github.com/depthsky2016/filewise/releases/tag/v0.9.5">Filewise v0.9.5</a><br>
-<code>12-18</code> <a href="https://github.com/depthsky2016/zapthen/releases/tag/v0.70.9">Zapthen v0.70.9</a><br>
-<code>12-11</code> <a href="https://github.com/depthsky2016/freshen/releases/tag/v0.8.16">常新 Freshen v0.8.16</a>
+<code>12-20</code> <a href="https://github.com/depthsky2016/filewise/releases/tag/v0.9.5">Filewise v0.9.5</a>
 <!-- releases:end -->
 
 </td>
@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
+<code>12-22</code> <a href="https://sidegiants.com/en/compliance/icp-name-mismatch-resave/?ct=github-profile">App Store Connect said our developer name did not match the ICP filing, and re-saving the number with a trailing space fixed it</a><br>
 <code>12-21</code> <a href="https://sidegiants.com/en/growth/app-store-localization-en-gb/?ct=github-profile">Our App Store localization skipped English (UK), so most of our apps showed Chinese names in Brazil and Russia</a><br>
 <code>12-20</code> <a href="https://sidegiants.com/en/growth/free-promo-queue/?ct=github-profile">We rotate free promotions across our iOS apps, three days free each with one day between, and the schedule only says the earliest date an app can go</a><br>
-<code>12-19</code> <a href="https://sidegiants.com/en/automation/batch-image-quota-resume/?ct=github-profile">When Our AI Image Quota Ran Out Mid-Batch, the Script Slept Until the Reset and Picked Up Where It Stopped, and All 120 Images Were Done in a Day</a><br>
-<code>12-18</code> <a href="https://sidegiants.com/en/dev/mac-catalyst-browser/?ct=github-profile">Mac Catalyst Got Our iOS Browser Running on the Mac After Changing Three Files, and Mac Habits Took Three More Hours</a>
+<code>12-19</code> <a href="https://sidegiants.com/en/automation/batch-image-quota-resume/?ct=github-profile">When Our AI Image Quota Ran Out Mid-Batch, the Script Slept Until the Reset and Picked Up Where It Stopped, and All 120 Images Were Done in a Day</a>
 <!-- posts:end -->
 
 </td>
