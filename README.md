@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
+<code>12-23</code> <a href="https://sidegiants.com/en/dev/ios-quick-look-extension/?ct=github-profile">An iOS Quick Look extension never gets called for Markdown or zip, and after testing 262 file types we know it only gets the ones iOS shows as a bare file name</a><br>
 <code>12-22</code> <a href="https://sidegiants.com/en/compliance/icp-name-mismatch-resave/?ct=github-profile">App Store Connect said our developer name did not match the ICP filing, and re-saving the number with a trailing space fixed it</a><br>
 <code>12-21</code> <a href="https://sidegiants.com/en/growth/app-store-localization-en-gb/?ct=github-profile">Our App Store localization skipped English (UK), so most of our apps showed Chinese names in Brazil and Russia</a><br>
-<code>12-20</code> <a href="https://sidegiants.com/en/growth/free-promo-queue/?ct=github-profile">We rotate free promotions across our iOS apps, three days free each with one day between, and the schedule only says the earliest date an app can go</a><br>
-<code>12-19</code> <a href="https://sidegiants.com/en/automation/batch-image-quota-resume/?ct=github-profile">When Our AI Image Quota Ran Out Mid-Batch, the Script Slept Until the Reset and Picked Up Where It Stopped, and All 120 Images Were Done in a Day</a>
+<code>12-20</code> <a href="https://sidegiants.com/en/growth/free-promo-queue/?ct=github-profile">We rotate free promotions across our iOS apps, three days free each with one day between, and the schedule only says the earliest date an app can go</a>
 <!-- posts:end -->
 
 </td>
