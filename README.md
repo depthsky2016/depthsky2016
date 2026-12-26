@@ -44,7 +44,7 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **Latest releases** · 最近发布
 
 <!-- releases:start -->
-<code>12-25</code> <a href="https://github.com/depthsky2016/freshen/releases/tag/v0.11.0">常新 Freshen v0.11.0</a><br>
+<code>12-26</code> <a href="https://github.com/depthsky2016/freshen/releases/tag/v0.13.0">常新 Freshen v0.13.0</a><br>
 <code>12-24</code> <a href="https://github.com/depthsky2016/shotbox/releases/tag/v0.12.12">Shotbox v0.12.12</a><br>
 <code>12-24</code> <a href="https://github.com/depthsky2016/filewise/releases/tag/v0.9.6">Filewise v0.9.6</a><br>
 <code>12-22</code> <a href="https://github.com/depthsky2016/zapthen/releases/tag/v0.70.11">Zapthen v0.70.11</a>
