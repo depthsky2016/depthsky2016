@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
+<code>12-26</code> <a href="https://sidegiants.com/en/dev/xcode-cloud-free-hours/?ct=github-profile">We burned through Xcode Cloud's 25 free hours in one day by sending a dozen parallel branches to it</a><br>
 <code>12-25</code> <a href="https://sidegiants.com/en/ops/wechat-moments-code-first/?ct=github-profile">Put the promo code offer in the first line of a WeChat Moments post, because after we moved it up and reposted, three hours caught up with a whole afternoon</a><br>
 <code>12-24</code> <a href="https://sidegiants.com/en/dev/mac-app-self-update/?ct=github-profile">Our Mac app only updated itself when users clicked, so some people kept running a build nine versions old</a><br>
-<code>12-23</code> <a href="https://sidegiants.com/en/dev/ios-quick-look-extension/?ct=github-profile">An iOS Quick Look extension never gets called for Markdown or zip, and after testing 262 file types we know it only gets the ones iOS shows as a bare file name</a><br>
-<code>12-22</code> <a href="https://sidegiants.com/en/compliance/icp-name-mismatch-resave/?ct=github-profile">App Store Connect said our developer name did not match the ICP filing, and re-saving the number with a trailing space fixed it</a>
+<code>12-23</code> <a href="https://sidegiants.com/en/dev/ios-quick-look-extension/?ct=github-profile">An iOS Quick Look extension never gets called for Markdown or zip, and after testing 262 file types we know it only gets the ones iOS shows as a bare file name</a>
 <!-- posts:end -->
 
 </td>
