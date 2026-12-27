@@ -57,9 +57,9 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 
 <!-- posts:start -->
 <code>12-27</code> <a href="https://sidegiants.com/en/business/apple-developer-membership-benefits/?ct=github-profile">The free cloud model in the $99 Apple Developer Program requires the Small Business Program first</a><br>
-<code>12-26</code> <a href="https://sidegiants.com/en/dev/xcode-cloud-free-hours/?ct=github-profile">We burned through Xcode Cloud's 25 free hours in one day by sending a dozen parallel branches to it</a><br>
-<code>12-25</code> <a href="https://sidegiants.com/en/ops/wechat-moments-code-first/?ct=github-profile">Put the promo code offer in the first line of a WeChat Moments post, because after we moved it up and reposted, three hours caught up with a whole afternoon</a><br>
-<code>12-24</code> <a href="https://sidegiants.com/en/dev/mac-app-self-update/?ct=github-profile">Our Mac app only updated itself when users clicked, so some people kept running a build nine versions old</a>
+<code>12-26</code> <a href="https://sidegiants.com/en/dev/xcode-cloud-free-hours/?ct=github-profile">Xcode Cloud's 25 free hours are shared by every app and run out fast when parallel branches all send builds</a><br>
+<code>12-24</code> <a href="https://sidegiants.com/en/dev/mac-app-self-update/?ct=github-profile">When our Mac app only updated itself on click, fixes never reached people still running an old build</a><br>
+<code>12-23</code> <a href="https://sidegiants.com/en/dev/ios-quick-look-extension/?ct=github-profile">An iOS Quick Look extension never gets called for Markdown or zip, and only gets the formats iOS shows as a bare file name</a>
 <!-- posts:end -->
 
 </td>
