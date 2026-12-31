@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
-<code>12-27</code> <a href="https://sidegiants.com/en/business/apple-developer-membership-benefits/?ct=github-profile">The free cloud model in the $99 Apple Developer Program requires the Small Business Program first</a><br>
-<code>12-26</code> <a href="https://sidegiants.com/en/dev/xcode-cloud-free-hours/?ct=github-profile">Xcode Cloud's 25 free hours are shared by every app and run out fast when parallel branches all send builds</a><br>
-<code>12-24</code> <a href="https://sidegiants.com/en/dev/mac-app-self-update/?ct=github-profile">When our Mac app only updated itself on click, fixes never reached people still running an old build</a><br>
-<code>12-23</code> <a href="https://sidegiants.com/en/dev/ios-quick-look-extension/?ct=github-profile">An iOS Quick Look extension never gets called for Markdown or zip, and only gets the formats iOS shows as a bare file name</a>
+<code>12-31</code> <a href="https://sidegiants.com/business/what-to-charge-for/?ct=github-profile">第一次给产品定收费点，三稿方案的取舍</a><br>
+<code>12-30</code> <a href="https://sidegiants.com/dev/accepting-ai-work/?ct=github-profile">测试全部通过以后，怎样验收 AI 做的功能</a><br>
+<code>12-29</code> <a href="https://sidegiants.com/company/premise-check-and-stop-rules/?ct=github-profile">产品立项的前提验证与终止条件，24 小时从开始到结束</a><br>
+<code>12-28</code> <a href="https://sidegiants.com/dev/feature-to-product-structure/?ct=github-profile">AI 按代码摆出的界面，怎样按使用时刻重排</a>
 <!-- posts:end -->
 
 </td>
