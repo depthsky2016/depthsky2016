@@ -56,10 +56,10 @@ AI 会理解人吗？我想会的，至少看起来是。但 AI 会替代人吗�
 **On my blog** · 最近在写 <sub><a href="https://sidegiants.com/?ct=github-profile">中文版</a></sub>
 
 <!-- posts:start -->
+<code>01-02</code> <a href="https://sidegiants.com/growth/first-run-and-return/?ct=github-profile">新用户第一次打开，先让他得到一样东西</a><br>
 <code>01-01</code> <a href="https://sidegiants.com/growth/stranger-gets-it/?ct=github-profile">给没听过你的人设计官网首屏</a><br>
 <code>12-31</code> <a href="https://sidegiants.com/business/what-to-charge-for/?ct=github-profile">第一次给产品定收费点，三稿方案的取舍</a><br>
-<code>12-30</code> <a href="https://sidegiants.com/dev/accepting-ai-work/?ct=github-profile">测试全部通过以后，怎样验收 AI 做的功能</a><br>
-<code>12-29</code> <a href="https://sidegiants.com/company/premise-check-and-stop-rules/?ct=github-profile">产品立项的前提验证与终止条件，24 小时从开始到结束</a>
+<code>12-30</code> <a href="https://sidegiants.com/dev/accepting-ai-work/?ct=github-profile">测试全部通过以后，怎样验收 AI 做的功能</a>
 <!-- posts:end -->
 
 </td>
